@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style="background-color:skyblue;">
+    <h1 style="text-align: center;">student registeration form</h1>
+    <hr color="white">
+    <div style=>
+    <form action="/">
+        
+        <label for="Firstname">Firstname</label><br>
+        <input type="text" placeholder="Enter first name" id="Firstname" required maxlength="15">
+        <br>
+       
+    
+        <label for="Middlename">Middlename</label><br>
+        <input type="text" placeholder="Enter middle name" id="Middlename"><br>
+        
+    
+        <label for="Lastname">Lastname</label><br>
+        <input type="text" placeholder="Enter last name" id="Lastname" required maxlength="15"> <br>
+        &nbsp;
+        <div>
+        <label>course</label>
+        <select>
+            <option value="course">course</option>
+            <option value="bca">bca</option>
+            <option value="bba">bba</option>
+            <option value="bcom">bcom</option>
+            <option value="ba">ba</option>
+            </select>
+        </div>
+        &nbsp;
+        <div>
+        <label for="">Gender:</label><br>
+        <input type="radio" name="Gender" id="male" required>
+        <label for="male">male</label>
+        <input type="radio" name="Gender" id="female" required>
+        <label for="female">female</label>
+        <input type="radio" name="Gender" id="other" required>
+        <label for="other">other</label>
+
+    </div><br>
+    <div>
+        <label for="phone">phone</label>
+        <input type="tel" placeholder="Ex 0123456789" id="phone" maxlength="10" required>
+    </div><br>
+    <div>
+        <label for="currentaddress">current address:</label><br>
+    <textarea name="" id="" cols="30" rows="5" id="currentaddress"> current address</textarea>
+</div>
+<div>
+    <label for="email">Email</label><br>
+    <input type="email" placeholder="Ex@gmail.com" id="email" required>
+</div><br>
+<div>
+    <label for="password">password</label><br>
+<input type="password" placeholder="123@abc" id="password" required maxlength="8" minlength="6">
+
+</div>
+<div>
+    <label for="repassword">re_type password</label><br>
+<input type="password" placeholder="123@abc" id="repassword" required maxlength="8" minlength="6">
+
+</div><br>
+<button style="background-color: green;color: white;">Register</button>
+    </form>
+</div>
+
+</body>
+</html>

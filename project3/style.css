@@ -1,0 +1,40 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+
+h1{
+    text-align: center;
+    /* color: whitesmoke; */
+    font-size: 120px;
+color: rgba(255,255,255,.4);
+}
+h2{
+    text-align: center;
+    font-size: 30px;
+   font-family: 'Courier New', Courier, monospace;
+   color: gray;
+}
+.parallax-1{
+    background: url("parallax.jpg") no-repeat;
+    background-attachment: fixed;
+    background-size:cover;
+    background-position: center;
+    padding: 10% 0;
+}
+.parallax-2{
+    background:url("parallax2.jpg") no-repeat;
+    background-attachment: fixed;
+    background-size:cover;
+    background-position: center;
+    padding: 10% 0;
+}
+.parallax-3{
+    background:url("parallax.jpg") no-repeat;
+    background-attachment: fixed;
+    background-size:cover;
+    background-position: center;
+    padding: 10% 0;
+}

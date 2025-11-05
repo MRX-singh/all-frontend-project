@@ -1,0 +1,47 @@
+h2{
+    text-align: center;
+}
+
+body{
+    background-color: rgb(4,195,106);
+    font-family: Verdana;
+    
+}
+#form_element{
+
+    background-color: white;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: auto;
+    box-shadow: inset;
+    border-left: 10px;
+    border-right: 10px;
+    padding: 1%;
+}
+button{
+    text-align: center;
+    padding: 2px;
+    background-color: rgb(4,195,106);
+    width: 100%;
+    text-decoration-color: black;
+    border-radius: 2px;
+    display: block;
+   
+}
+.input_form input{
+    width: 95%;
+    border-color: rgb(192,192,192);
+
+}
+textarea{
+    width: 95%;
+}
+select{
+    width: 95%;
+    border-color: rgb(192,192,192);
+    
+}
+#form_element select{
+padding: 2%;
+}

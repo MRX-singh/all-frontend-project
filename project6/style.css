@@ -1,0 +1,61 @@
+.contact{
+    margin-top: 1%;
+    margin-bottom: 1%;
+    margin-left: 10%;
+    margin-right:10%;
+    border:2px solid whitesmoke;  
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 40px;
+    width: 100%;
+    max-width: 600px;
+    animation: float 3s ease-in-out infinite;
+    
+}
+input {
+    margin-top:2%;
+    margin-left: 2%;
+    margin-right: 2%;
+    min-width: 30%;
+    padding: 4px;
+  box-sizing: border-box;
+    border-radius: 10px;
+    border-color: whitesmoke;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+textarea{
+    margin-top:2%;
+    margin-left: 2%;
+    margin-right: 2%;
+    min-width: 30%;
+    border-radius: 10px;
+    border-color: black;
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+}
+button{
+    min-width: 50%;
+    margin-left: 5%;
+    margin-bottom: 2%;
+    border-color: whitesmoke;
+
+}
+button:hover{
+    background-color:;
+    transform: scale(1.05);
+}
+body{
+    font-family: 'Nunito', sans-serif;
+            background-color: #FFE5B4; /* Pastel orange background */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 1;
+            padding: 20px;
+            box-sizing: border-box;
+ }

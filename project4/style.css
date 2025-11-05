@@ -1,0 +1,96 @@
+
+body{
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #F4F6F9;
+  margin: 0%;
+}
+
+header{
+    text-align: center;
+    background-color: rgb(76,175,80);
+    margin-top: 0%;
+    padding-top: 25px;
+    padding-bottom: 25px;
+    color: #FFFFFF;
+    letter-spacing: 1px;
+
+}
+nav{
+  background-color: rgb(52,58,64);
+padding-top: 12px;
+padding-bottom: 12px;
+text-align: center;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+nav a{
+  color: #FFFFFF;
+  letter-spacing: 1px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 0 20px;
+  text-decoration: none;
+}
+nav a:hover{
+color: red;
+text-decoration:underline ;
+}
+
+div{
+  text-align:left;
+ padding: 25px;
+  margin-right:100px;
+  margin-left: 100px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+background-color: #FFFFFF;
+font-size: 20px;
+color: #0b1324;
+border-radius: 1px;
+transition: box-shadow 0.3s ease;
+}
+
+ h2,h3{
+  color: #007BFF;
+ 
+}
+table {
+    border-collapse: collapse;
+    width:100%;
+    padding: 12px;
+  }
+  table th, table td{
+    border: 1px solid #DDD;
+    text-align: center;
+    padding: 12px;
+    text-align: left;
+  }
+  th{
+    background-color: #F1F1F1;
+  }
+  tr:nth-child(even){
+    background-color: #F1F1F1;
+  }
+#name{
+min-width: 90%;
+min-height: 50px;
+
+}
+#Email{
+  min-width: 90%;
+  min-height: 50px;
+
+}
+#message{
+  min-width: 90%;
+  min-height: 120px;
+  
+}
+.send{
+  min-width: 70%;
+  min-height: 50px;
+  background-color: #007BFF;
+  color: #DDD;
+  font-size: 26px;
+  border-color: #007BFF;
+  margin-left: 10%;
+}
